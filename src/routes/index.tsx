@@ -7,16 +7,27 @@ export const Route = createFileRoute('/')({
 function SaraHomeMed() {
   return (
     <div style={{ background: '#f5f9fc', color: '#333', fontFamily: "'Segoe UI', system-ui, sans-serif" }}>
-      {/* Header */}
-      <header style={{
-        background: 'linear-gradient(135deg, #0a4f99, #2bc48a)',
-        color: 'white',
-        padding: '20px',
-        textAlign: 'center',
-      }}>
-        <h1 style={{ fontSize: '2rem', fontWeight: 'bold', marginBottom: '8px' }}>SaraHome MED</h1>
-        <p style={{ fontSize: '1.1rem', opacity: 0.9 }}>Îngrijiri medicale la domiciliu</p>
-      </header>
+      {/* Hero Premium / Acasă */}
+      <section id="acasa" className="hero-premium">
+        {/* Decorative background circles */}
+        <div className="hero-deco" style={{ width: 380, height: 380, top: '-90px', right: '-70px' }} />
+        <div className="hero-deco" style={{ width: 240, height: 240, bottom: '50px', left: '-60px' }} />
+        <div className="hero-deco" style={{ width: 130, height: 130, bottom: '200px', right: '18%' }} />
+
+        <div className="hero-overlay">
+          {/* Logo */}
+          <img src="/logo.png" className="hero-logo" alt="SaraHome MED logo" />
+
+          <h1>SaraHome MED</h1>
+          <h2>Îngrijire Medicală la Domiciliu cu Profesionalism și Empatie</h2>
+          <p>Onorăm viața la orice vârstă și aducem sănătatea direct în confortul casei dumneavoastră.</p>
+
+          <div className="hero-buttons">
+            <a href="#servicii" className="btn-primary">Serviciile Noastre</a>
+            <a href="#suport" className="btn-secondary">Contactează-ne</a>
+          </div>
+        </div>
+      </section>
 
       {/* Nav */}
       <nav style={{
@@ -53,41 +64,6 @@ function SaraHomeMed() {
           ))}
         </ul>
       </nav>
-
-      {/* Hero / Acasă */}
-      <section id="acasa" style={{ padding: '70px 10%', minHeight: '100vh', textAlign: 'center' }}>
-        <h1 style={{ fontSize: '3rem', color: '#0a4f99', marginBottom: '20px' }}>
-          Bine ați venit la SaraHome MED
-        </h1>
-
-        <Card>
-          <h2 style={{ color: '#0a4f99', marginBottom: '20px' }}>Onorăm viața la orice vârstă.</h2>
-          <p style={{ fontSize: '1.2rem', maxWidth: '900px', margin: 'auto' }}>
-            Oferim zâmbete și sănătate în fiecare cămin.
-            Suntem alături de dumneavoastră prin servicii profesionale de
-            îngrijire medicală la domiciliu, oferite cu respect,
-            empatie și responsabilitate.
-          </p>
-          <a
-            href="#servicii"
-            style={{
-              display: 'inline-block',
-              background: '#2bc48a',
-              color: 'white',
-              textDecoration: 'none',
-              padding: '12px 25px',
-              borderRadius: '30px',
-              marginTop: '20px',
-              transition: '0.3s',
-              fontWeight: 'bold',
-            }}
-            onMouseOver={e => (e.currentTarget.style.background = '#0a4f99')}
-            onMouseOut={e => (e.currentTarget.style.background = '#2bc48a')}
-          >
-            Descoperă serviciile noastre
-          </a>
-        </Card>
-      </section>
 
       {/* Despre */}
       <section id="despre" style={{ padding: '70px 10%', minHeight: '100vh' }}>
